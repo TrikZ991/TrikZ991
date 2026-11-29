@@ -28,4 +28,4 @@ Python · pandas · scikit-learn · Matplotlib · Jupyter · Streamlit
 ## Контакты
 
 Telegram: @nikglazkov91             
-Почта: kolaglazkov2@gmail.com
+Почта: kolya.glazkov.96@mail.ru
